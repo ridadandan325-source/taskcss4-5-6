@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floating Articles</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', serif;
+      background-color: #FF69B4;
+      padding: 30px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #2B1C0F;
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .article-row {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .article-block {
+      background-color: #E0E0E0;
+      border: 1px solid #D0D0D0;
+      padding: 20px;
+      flex: 1;
+      color: #000000;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow: hidden;
+      height: 200px;
+    }
+
+    .article-block p {
+      margin: 0;
+    }
+
+    .scrollable-section {
+      background-color: #FF69B4;
+      border-top: 4px solid #000000;
+      border-bottom: 4px solid #000000;
+      padding: 30px;
+      margin: 30px 0;
+    }
+
+    .scrollable-content {
+      background-color: #FFFFFF;
+      padding: 25px;
+      max-height: 200px;
+      overflow-y: auto;
+      border: 1px solid #CCCCCC;
+    }
+
+    .scrollable-content p {
+      color: #000000;
+      font-weight: bold;
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0;
+    }
+    .scrollable-content::-webkit-scrollbar {
+      width: 12px;
+    }
+
+    .scrollable-content::-webkit-scrollbar-track {
+      background: #E0E0E0;
+    }
+
+    .scrollable-content::-webkit-scrollbar-thumb {
+      background: #888888;
+      border-radius: 6px;
+    }
+
+    .scrollable-content::-webkit-scrollbar-thumb:hover {
+      background: #666666;
+    }
+
+    .article-row.two-blocks .article-block {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Floating Articles</h1>
+
+    <div class="article-row">
+      <div class="article-block">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque elementum purus a justo pellentesque, quis varius arcu scelerisque. Nam consectetur, nisl eget tincidunt tincidunt, nisi nisl aliquam nisi, eget aliquam nisl nisl eget nisl. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div class="article-block">
+        <p>Fusce molestie, ipsum id interdum commodo, mauris dui sagittis lorem, sit amet aliquet dui nisl dapibus augue. Maecenas auctor eros sit amet nisl tincidunt, eget aliquam nisl nisl eget nisl. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+      </div>
+      <div class="article-block">
+        <p>Nullam eget lacus ex. Ut commodo dolor id odio mattis lacinia. Vestibulum varius, lectus non facilisis faucibus, magna ex porttitor nisl, sit amet aliquet dui nisl dapibus augue. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+      </div>
+    </div>
+
+    <div class="scrollable-section">
+      <div class="scrollable-content">
+        <p>Phasellus vitae pulvinar ipsum. Proin egestas lobortis mauris. Ut vel est vel nulla euismod pretium eu aliquet diam. Nulla ac auctor ante, volutpat pharetra nunc. Etiam nec nisl gravida, efficitur felis gravida, facilisis risus. Nunc augue sem, molestie ac congue at, auctor sit amet turpis. Nulla egestas ullamcorper auctor. Phasellus vitae pulvinar ipsum. Proin egestas lobortis mauris. Ut vel est vel nulla euismod pretium eu aliquet diam. Nulla ac auctor ante, volutpat pharetra nunc. Etiam nec nisl gravida, efficitur felis gravida, facilisis risus. Nunc augue sem, molestie ac congue at, auctor sit amet turpis. Nulla egestas ullamcorper auctor.</p>
+      </div>
+    </div>
+
+    <div class="article-row two-blocks">
+      <div class="article-block">
+        <p>Morbi commodo bibendum mattis. Vivamus commodo ex felis, quis dictum quam molestie quis. Mauris nunc felis, sagittis vel massa id, tincidunt tincidunt nisi. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="article-block">
+        <p>Nullam eget lacus ex. Ut commodo dolor id odio mattis lacinia. Vestibulum varius, lectus non facilisis faucibus, magna ex porttitor nisl, sit amet aliquet dui nisl dapibus augue. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

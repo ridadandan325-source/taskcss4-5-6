@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Articles - External CSS Sheet!</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', serif;
+      background-color: #F2F2D3;
+      padding: 30px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #000000;
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .content-block {
+      background-color: #FFFFFF;
+      border: 1px solid #000000;
+      padding: 25px;
+      margin-bottom: 25px;
+    }
+
+    .content-block.red {
+      border: 1px dashed #FF0000;
+    }
+
+    .content-block h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #000000;
+    }
+
+    .content-block.red h2 {
+      color: #FF0000;
+    }
+
+    .content-block p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #000000;
+    }
+
+    .content-block.red p {
+      color: #FF0000;
+    }
+
+    .highlight-orange {
+      background-color: #FFDAB9;
+    }
+
+    .highlight-yellow {
+      background-color: #FFFF99;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CSS Articles - External CSS Sheet!</h1>
+
+    <div class="content-block">
+      <h2>Heading Num. 2</h2>
+      <p>Lorem <span class="highlight-orange">ipsum</span> dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <span class="highlight-orange">ipsum</span> quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed <span class="highlight-yellow">quis</span> ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+    </div>
+
+    <div class="content-block">
+      <h2>Heading Num. 2</h2>
+      <p>Donec nec lacus et felis scelerisque iaculis. Vestibulum ante <span class="highlight-orange">ipsum</span> primis in faucibus orci luctus et ultrices posuere cubilia curae; Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <span class="highlight-yellow">quis</span> nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+    </div>
+
+    <div class="content-block red">
+      <h2>Heading Num. 2</h2>
+      <p>Etiam in ex <span class="highlight-yellow">quis</span> eros hendrerit sollicitudin. Phasellus vitae pulvinar ipsum. Proin egestas lobortis mauris. Ut vel est vel nulla euismod pretium eu aliquet diam. Nulla ac auctor ante, volutpat pharetra nunc. Etiam nec nisl gravida, efficitur felis gravida, facilisis risus. Nunc augue sem, molestie ac congue at, auctor sit amet turpis. Nulla <span class="highlight-yellow">quis</span> egestas ullamcorper auctor. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <span class="highlight-orange">egestas</span> nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+  </div>
+</body>
+</html>

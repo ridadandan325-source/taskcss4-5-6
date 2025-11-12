@@ -1,0 +1,8 @@
+cd c:\Users\ridad\OneDrive\Pulpit\task4
+git init
+git remote add origin https://github.com/ridadandan325-source/taskcss4-5-6.git
+git add .
+git commit -m "Initial commit: Add task4 and task5 files"
+git branch -M main
+git push -u origin main
+
